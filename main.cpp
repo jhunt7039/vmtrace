@@ -15,7 +15,21 @@ bool fifo(std::vector<unsigned long long>& pages, unsigned long long page_num, i
             return false;
         }
     }
+    if (pages.size() == allocation) {
+        pages.erase(pages.begin());
+    }
+    pages.push_back(page_num);
+    return true;
+}
 
+bool lru(std::vector<unsigned long long>& pages, unsigned long long page_num, int allocation) {
+    for (int i = 0; i < pages.size(); i++) {
+        if (pages[i] == page_num) {
+            pages.erase(pages.begin() + i);
+            pages.push_back(page_num);
+            return false;
+        }
+    }
     if (pages.size() == allocation) {
         pages.erase(pages.begin());
     }
@@ -96,8 +110,15 @@ int main(int argc, char* argv[]) {
 	        unsigned long long page_num = regs.rip / page_size;
             ref_count++;
 
-            if (fifo(pages, page_num, allocation)) {
-                page_faults++;
+            if (strcmp(policy, "fifo") == 0) {
+                if (fifo(pages, page_num, allocation)) {
+                    page_faults++;
+                }
+            }
+            else if (strcmp(policy, "lru") == 0) {
+                if (lru(pages, page_num, allocation)) {
+                    page_faults++;
+                }
             }
 
             if (errno)
