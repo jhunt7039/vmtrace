@@ -7,6 +7,21 @@
 #include <sys/user.h>
 #include <string.h>
 #include <stdlib.h>
+#include <vector>
+
+bool fifo(std::vector<unsigned long long>& pages, unsigned long long page_num, int allocation) {
+    for (int i = 0; i < pages.size(); i++) {
+        if (pages[i] == page_num) {
+            return false;
+        }
+    }
+
+    if (pages.size() == allocation) {
+        pages.erase(pages.begin());
+    }
+    pages.push_back(page_num);
+    return true;
+}
 
 int main(int argc, char* argv[]) {
     const char* policy = "fifo";
@@ -40,6 +55,11 @@ int main(int argc, char* argv[]) {
         printf("No exe provided\n");
         return 1;
     }
+    
+    if (allocation <= 0) {
+        printf("Invalid allocation\n");
+        return 1;
+    }
 
     pid_t ch_pid = fork();
     if (ch_pid == 0) {
@@ -58,7 +78,11 @@ int main(int argc, char* argv[]) {
         ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
         perror("After PTRACE_SYSCALL");
 
-	long page_size = sysconf(_SC_PAGESIZE);
+	    long page_size = sysconf(_SC_PAGESIZE);
+        
+        std::vector<unsigned long long> pages;
+        unsigned long long ref_count = 0;
+        unsigned long long page_faults = 0;
 
         while(true) {
             pid_t who = wait(nullptr);
@@ -68,11 +92,18 @@ int main(int argc, char* argv[]) {
             // Get information about the current system call
             ptrace((__ptrace_request) PTRACE_GETREGS, ch_pid, nullptr, &regs);
 
-	    unsigned long long page_num = regs.rip / page_size;
+	        unsigned long long page_num = regs.rip / page_size;
+            ref_count++;
+
+            if (fifo(pages, page_num, allocation)) {
+                page_faults++;
+            }
 
             if (errno)
                 perror("After GET_SYSCALL_INFO");
-            printf("At: %llx Page: %llx\n", regs.rip, page_num);
+
+            printf("[%llu/%llu] At: %llx Page: %llx\n", ref_count, page_faults, regs.rip, page_num);
+
             // Continue tracing to the next system call of the child process
             ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
         }
