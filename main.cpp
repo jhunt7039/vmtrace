@@ -83,6 +83,7 @@ int main(int argc, char* argv[]) {
         std::vector<unsigned long long> pages;
         unsigned long long ref_count = 0;
         unsigned long long page_faults = 0;
+        unsigned long long prev_page = 0;
 
         while(true) {
             pid_t who = wait(nullptr);
@@ -102,12 +103,21 @@ int main(int argc, char* argv[]) {
             if (errno)
                 perror("After GET_SYSCALL_INFO");
 
-            printf("[%llu/%llu] At: %llx Page: %llx\n", ref_count, page_faults, regs.rip, page_num);
+            if (!quiet) {
+                if (page_num != prev_page || ref_count == 1) {
+                    printf("[%llu/%llu] At: %llx Page: %llx\n", ref_count, page_faults, regs.rip, page_num);
+                }
+                else if (verbose == true) {
+                    printf("[%llu/%llu] At: %llx\n", ref_count, page_faults, regs.rip);
+                }
+            }
+            prev_page = page_num;
 
             // Continue tracing to the next system call of the child process
             ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
         }
-        std::cout << "From Parent" << std::endl;
+        double percentage = (double) page_faults / ref_count * 100;
+        printf("Page Allocation: %d, RefCount: %llu, Page Faults: %llu (%.4f%%)\n", allocation, ref_count, page_faults, percentage);
     }
     return 0;
 }
