@@ -12,7 +12,7 @@ int main(int argc, char* argv[]) {
         // Tell parent to trace this process
         ptrace(static_cast<__ptrace_request>(PTRACE_TRACEME), getpid(), nullptr, nullptr);
         raise(SIGSTOP); // stop myself so the parent can start tracing
-        char *args[] = {(char *) "ls", (char *) "-l", nullptr};
+        char *args[] = {(char *) "./short-loop", nullptr};
         execvp(args[0], args);
     } else {
         user_regs_struct regs;
@@ -24,16 +24,22 @@ int main(int argc, char* argv[]) {
         // Start tracing at the (first) system call of the child process
         ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
         perror("After PTRACE_SYSCALL");
+
+	long page_size = sysconf(_SC_PAGESIZE);
+
         while(true) {
             pid_t who = wait(nullptr);
             if (errno)
                 perror("After parent wait in loop");
             if (who == -1 || errno) break;
             // Get information about the current system call
-            ptrace((__ptrace_request) PTRACE_GETREGS, ch_pid, null_ptr, &regs);
+            ptrace((__ptrace_request) PTRACE_GETREGS, ch_pid, nullptr, &regs);
+
+	    unsigned long long page_num = regs.rip / page_size;
+
             if (errno)
                 perror("After GET_SYSCALL_INFO");
-            printf("%llx\n", regs.rip);
+            printf("At: %llx Page: %llx\n", regs.rip, page_num);
             // Continue tracing to the next system call of the child process
             ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
         }
