@@ -5,15 +5,48 @@
 #include <sys/errno.h>
 #include <linux/ptrace.h>
 #include <sys/user.h>
+#include <string.h>
+#include <stdlib.h>
 
 int main(int argc, char* argv[]) {
+    const char* policy = "fifo";
+    int allocation = 10;
+    bool verbose = false;
+    bool quiet = false;
+    int command_index = -1;
+    
+    for (int i = 1; i < argc; i++) {
+        if (strcmp(argv[i], "-p") == 0 && i + 1 < argc) {
+            policy = argv[i + 1];
+            i++;
+        }
+        else if (strcmp(argv[i], "-n") == 0 && i + 1 < argc) {
+            allocation = atoi(argv[i + 1]);
+            i++;
+        }  
+        else if (strcmp(argv[i], "-v") == 0) {
+            verbose = true;
+        } 
+        else if (strcmp(argv[i], "-q") == 0) {
+            quiet = true;
+        }
+        else {
+            command_index = i;
+            break;
+        } 
+    }
+
+    if (command_index == -1) {
+        printf("No exe provided\n");
+        return 1;
+    }
+
     pid_t ch_pid = fork();
     if (ch_pid == 0) {
         // Tell parent to trace this process
         ptrace(static_cast<__ptrace_request>(PTRACE_TRACEME), getpid(), nullptr, nullptr);
         raise(SIGSTOP); // stop myself so the parent can start tracing
-        char *args[] = {(char *) "./short-loop", nullptr};
-        execvp(args[0], args);
+        execvp(argv[command_index], &argv[command_index]);
     } else {
         user_regs_struct regs;
         // Wait for the child to stop before starting to trace its system calls
