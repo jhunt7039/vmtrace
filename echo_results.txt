@@ -1,0 +1,189 @@
+Policy: fifo
+hello
+Page Allocation: 10, RefCount: 2149565, Page Faults: 7172 (0.3336%)
+Policy: lru
+hello
+Page Allocation: 10, RefCount: 2149137, Page Faults: 5781 (0.2690%)
+Policy: clock
+hello
+Page Allocation: 10, RefCount: 2148931, Page Faults: 6754 (0.3143%)
+Policy: fifo
+hello
+Page Allocation: 20, RefCount: 2146715, Page Faults: 1318 (0.0614%)
+Policy: lru
+hello
+Page Allocation: 20, RefCount: 2147633, Page Faults: 1071 (0.0499%)
+Policy: clock
+hello
+Page Allocation: 20, RefCount: 2146517, Page Faults: 1163 (0.0542%)
+Policy: fifo
+hello
+Page Allocation: 30, RefCount: 2150073, Page Faults: 808 (0.0376%)
+Policy: lru
+hello
+Page Allocation: 30, RefCount: 2147192, Page Faults: 704 (0.0328%)
+Policy: clock
+hello
+Page Allocation: 30, RefCount: 2144816, Page Faults: 747 (0.0348%)
+Policy: fifo
+hello
+Page Allocation: 40, RefCount: 2146808, Page Faults: 696 (0.0324%)
+Policy: lru
+hello
+Page Allocation: 40, RefCount: 2150313, Page Faults: 587 (0.0273%)
+Policy: clock
+hello
+Page Allocation: 40, RefCount: 2148798, Page Faults: 610 (0.0284%)
+Policy: fifo
+hello
+Page Allocation: 50, RefCount: 2148615, Page Faults: 591 (0.0275%)
+Policy: lru
+hello
+Page Allocation: 50, RefCount: 2149227, Page Faults: 527 (0.0245%)
+Policy: clock
+hello
+Page Allocation: 50, RefCount: 2149263, Page Faults: 542 (0.0252%)
+Policy: fifo
+hello
+Page Allocation: 60, RefCount: 2145915, Page Faults: 537 (0.0250%)
+Policy: lru
+hello
+Page Allocation: 60, RefCount: 2149494, Page Faults: 460 (0.0214%)
+Policy: clock
+hello
+Page Allocation: 60, RefCount: 2149449, Page Faults: 478 (0.0222%)
+Policy: fifo
+hello
+Page Allocation: 70, RefCount: 2146304, Page Faults: 465 (0.0217%)
+Policy: lru
+hello
+Page Allocation: 70, RefCount: 2146901, Page Faults: 420 (0.0196%)
+Policy: clock
+hello
+Page Allocation: 70, RefCount: 2149005, Page Faults: 438 (0.0204%)
+Policy: fifo
+hello
+Page Allocation: 80, RefCount: 2146613, Page Faults: 428 (0.0199%)
+Policy: lru
+hello
+Page Allocation: 80, RefCount: 2149857, Page Faults: 384 (0.0179%)
+Policy: clock
+hello
+Page Allocation: 80, RefCount: 2149704, Page Faults: 395 (0.0184%)
+Policy: fifo
+hello
+Page Allocation: 90, RefCount: 2147321, Page Faults: 405 (0.0189%)
+Policy: lru
+hello
+Page Allocation: 90, RefCount: 2146988, Page Faults: 374 (0.0174%)
+Policy: clock
+hello
+Page Allocation: 90, RefCount: 2146214, Page Faults: 377 (0.0176%)
+Policy: fifo
+hello
+Page Allocation: 100, RefCount: 2149164, Page Faults: 393 (0.0183%)
+Policy: lru
+hello
+Page Allocation: 100, RefCount: 2149623, Page Faults: 367 (0.0171%)
+Policy: clock
+hello
+Page Allocation: 100, RefCount: 2148631, Page Faults: 373 (0.0174%)
+Policy: fifo
+hello
+Page Allocation: 100, RefCount: 2149191, Page Faults: 393 (0.0183%)
+Policy: lru
+hello
+Page Allocation: 100, RefCount: 2146313, Page Faults: 367 (0.0171%)
+Policy: clock
+hello
+Page Allocation: 100, RefCount: 2149921, Page Faults: 373 (0.0173%)
+Policy: fifo
+hello
+Page Allocation: 110, RefCount: 2148807, Page Faults: 382 (0.0178%)
+Policy: lru
+hello
+Page Allocation: 110, RefCount: 2147114, Page Faults: 361 (0.0168%)
+Policy: clock
+hello
+Page Allocation: 110, RefCount: 2149761, Page Faults: 360 (0.0167%)
+Policy: fifo
+hello
+Page Allocation: 120, RefCount: 2146886, Page Faults: 366 (0.0170%)
+Policy: lru
+hello
+Page Allocation: 120, RefCount: 2148339, Page Faults: 344 (0.0160%)
+Policy: clock
+hello
+Page Allocation: 120, RefCount: 2146391, Page Faults: 349 (0.0163%)
+Policy: fifo
+hello
+Page Allocation: 130, RefCount: 2149725, Page Faults: 357 (0.0166%)
+Policy: lru
+hello
+Page Allocation: 130, RefCount: 2146385, Page Faults: 326 (0.0152%)
+Policy: clock
+hello
+Page Allocation: 130, RefCount: 2149400, Page Faults: 336 (0.0156%)
+Policy: fifo
+hello
+Page Allocation: 140, RefCount: 2150139, Page Faults: 356 (0.0166%)
+Policy: lru
+hello
+Page Allocation: 140, RefCount: 2148313, Page Faults: 321 (0.0149%)
+Policy: clock
+hello
+Page Allocation: 140, RefCount: 2147525, Page Faults: 335 (0.0156%)
+Policy: fifo
+hello
+Page Allocation: 150, RefCount: 2148513, Page Faults: 341 (0.0159%)
+Policy: lru
+hello
+Page Allocation: 150, RefCount: 2149323, Page Faults: 317 (0.0147%)
+Policy: clock
+hello
+Page Allocation: 150, RefCount: 2149857, Page Faults: 324 (0.0151%)
+Policy: fifo
+hello
+Page Allocation: 160, RefCount: 2149590, Page Faults: 328 (0.0153%)
+Policy: lru
+hello
+Page Allocation: 160, RefCount: 2151459, Page Faults: 312 (0.0145%)
+Policy: clock
+hello
+Page Allocation: 160, RefCount: 2147031, Page Faults: 314 (0.0146%)
+Policy: fifo
+hello
+Page Allocation: 170, RefCount: 2148681, Page Faults: 321 (0.0149%)
+Policy: lru
+hello
+Page Allocation: 170, RefCount: 2149239, Page Faults: 312 (0.0145%)
+Policy: clock
+hello
+Page Allocation: 170, RefCount: 2148840, Page Faults: 311 (0.0145%)
+Policy: fifo
+hello
+Page Allocation: 180, RefCount: 2149197, Page Faults: 311 (0.0145%)
+Policy: lru
+hello
+Page Allocation: 180, RefCount: 2146811, Page Faults: 312 (0.0145%)
+Policy: clock
+hello
+Page Allocation: 180, RefCount: 2149326, Page Faults: 310 (0.0144%)
+Policy: fifo
+hello
+Page Allocation: 190, RefCount: 2148795, Page Faults: 308 (0.0143%)
+Policy: lru
+hello
+Page Allocation: 190, RefCount: 2146775, Page Faults: 308 (0.0143%)
+Policy: clock
+hello
+Page Allocation: 190, RefCount: 2148057, Page Faults: 307 (0.0143%)
+Policy: fifo
+hello
+Page Allocation: 200, RefCount: 2149284, Page Faults: 300 (0.0140%)
+Policy: lru
+hello
+Page Allocation: 200, RefCount: 2148750, Page Faults: 303 (0.0141%)
+Policy: clock
+hello
+Page Allocation: 200, RefCount: 2149242, Page Faults: 303 (0.0141%)

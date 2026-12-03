@@ -37,6 +37,28 @@ bool lru(std::vector<unsigned long long>& pages, unsigned long long page_num, in
     return true;
 }
 
+bool clock(std::vector<unsigned long long>& pages, std::vector<int>& ref_bits, int& hand, unsigned long long page_num, int allocation) {
+    for (int i = 0; i < pages.size(); i++) {
+        if (pages[i] == page_num) {
+            ref_bits[i] = 1;
+            return false;
+        }
+    }
+    if (pages.size() < allocation) {
+        pages.push_back(page_num);
+        ref_bits.push_back(1);
+        return true;
+    }
+    while (ref_bits[hand] == 1) {
+        ref_bits[hand] = 0;
+        hand = (hand + 1) % allocation;
+    }
+    pages[hand] = page_num;
+    ref_bits[hand] = 1;
+    hand = (hand + 1) % allocation;
+    return true;
+}
+
 int main(int argc, char* argv[]) {
     const char* policy = "fifo";
     int allocation = 10;
@@ -95,6 +117,8 @@ int main(int argc, char* argv[]) {
 	    long page_size = sysconf(_SC_PAGESIZE);
         
         std::vector<unsigned long long> pages;
+        std::vector<int> ref_bits;
+        int hand = 0;
         unsigned long long ref_count = 0;
         unsigned long long page_faults = 0;
         unsigned long long prev_page = 0;
@@ -117,6 +141,11 @@ int main(int argc, char* argv[]) {
             }
             else if (strcmp(policy, "lru") == 0) {
                 if (lru(pages, page_num, allocation)) {
+                    page_faults++;
+                }
+            }
+            else if (strcmp(policy, "clock") == 0) {
+                if (clock(pages, ref_bits, hand, page_num, allocation)) {
                     page_faults++;
                 }
             }

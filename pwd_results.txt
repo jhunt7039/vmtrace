@@ -1,0 +1,180 @@
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 10, RefCount: 2192095, Page Faults: 7846 (0.3579%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 10, RefCount: 2192185, Page Faults: 6414 (0.2926%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 10, RefCount: 2189884, Page Faults: 7404 (0.3381%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 20, RefCount: 2189440, Page Faults: 1721 (0.0786%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 20, RefCount: 2188858, Page Faults: 1412 (0.0645%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 20, RefCount: 2191362, Page Faults: 1518 (0.0693%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 30, RefCount: 2191199, Page Faults: 1056 (0.0482%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 30, RefCount: 2192728, Page Faults: 918 (0.0419%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 30, RefCount: 2191477, Page Faults: 976 (0.0445%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 40, RefCount: 2192832, Page Faults: 875 (0.0399%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 40, RefCount: 2190895, Page Faults: 730 (0.0333%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 40, RefCount: 2191792, Page Faults: 760 (0.0347%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 50, RefCount: 2191972, Page Faults: 741 (0.0338%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 50, RefCount: 2190010, Page Faults: 640 (0.0292%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 50, RefCount: 2192530, Page Faults: 667 (0.0304%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 60, RefCount: 2191936, Page Faults: 663 (0.0302%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 60, RefCount: 2190526, Page Faults: 544 (0.0248%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 60, RefCount: 2190085, Page Faults: 572 (0.0261%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 70, RefCount: 2189299, Page Faults: 575 (0.0263%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 70, RefCount: 2191681, Page Faults: 495 (0.0226%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 70, RefCount: 2192641, Page Faults: 519 (0.0237%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 80, RefCount: 2191354, Page Faults: 528 (0.0241%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 80, RefCount: 2191828, Page Faults: 456 (0.0208%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 80, RefCount: 2192395, Page Faults: 465 (0.0212%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 90, RefCount: 2191585, Page Faults: 500 (0.0228%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 90, RefCount: 2190595, Page Faults: 445 (0.0203%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 90, RefCount: 2190811, Page Faults: 455 (0.0208%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 100, RefCount: 2188774, Page Faults: 478 (0.0218%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 100, RefCount: 2191939, Page Faults: 432 (0.0197%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 100, RefCount: 2190316, Page Faults: 443 (0.0202%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 110, RefCount: 2191843, Page Faults: 449 (0.0205%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 110, RefCount: 2189464, Page Faults: 411 (0.0188%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 110, RefCount: 2192914, Page Faults: 419 (0.0191%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 120, RefCount: 2192938, Page Faults: 431 (0.0197%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 120, RefCount: 2192821, Page Faults: 394 (0.0180%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 120, RefCount: 2188897, Page Faults: 404 (0.0185%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 130, RefCount: 2189953, Page Faults: 410 (0.0187%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 130, RefCount: 2193445, Page Faults: 380 (0.0173%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 130, RefCount: 2191969, Page Faults: 387 (0.0177%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 140, RefCount: 2188378, Page Faults: 397 (0.0181%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 140, RefCount: 2191867, Page Faults: 369 (0.0168%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 140, RefCount: 2189482, Page Faults: 382 (0.0174%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 150, RefCount: 2189638, Page Faults: 393 (0.0179%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 150, RefCount: 2192881, Page Faults: 360 (0.0164%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 150, RefCount: 2189500, Page Faults: 374 (0.0171%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 160, RefCount: 2190625, Page Faults: 384 (0.0175%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 160, RefCount: 2189536, Page Faults: 353 (0.0161%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 160, RefCount: 2189596, Page Faults: 367 (0.0168%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 170, RefCount: 2188344, Page Faults: 373 (0.0170%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 170, RefCount: 2192485, Page Faults: 351 (0.0160%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 170, RefCount: 2192893, Page Faults: 357 (0.0163%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 180, RefCount: 2191141, Page Faults: 366 (0.0167%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 180, RefCount: 2192473, Page Faults: 349 (0.0159%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 180, RefCount: 2191933, Page Faults: 350 (0.0160%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 190, RefCount: 2189368, Page Faults: 360 (0.0164%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 190, RefCount: 2189926, Page Faults: 343 (0.0157%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 190, RefCount: 2191276, Page Faults: 343 (0.0157%)
+Policy: fifo
+/home/jhunt/cis452/vmtrace
+Page Allocation: 200, RefCount: 2190476, Page Faults: 357 (0.0163%)
+Policy: lru
+/home/jhunt/cis452/vmtrace
+Page Allocation: 200, RefCount: 2192335, Page Faults: 343 (0.0156%)
+Policy: clock
+/home/jhunt/cis452/vmtrace
+Page Allocation: 200, RefCount: 2189182, Page Faults: 344 (0.0157%)
